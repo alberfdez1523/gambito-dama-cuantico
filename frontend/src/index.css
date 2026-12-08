@@ -1,3 +1,6 @@
+@import "tailwindcss";
+@config "../tailwind.config.ts";
+
 @font-face {
   font-family: 'Geist Sans';
   src: url('/fonts/Geist-Variable.woff2') format('woff2');
@@ -14,9 +17,6 @@
   font-display: swap;
 }
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
 
 /* ══════════════════════════════════════════
    Design Tokens
@@ -374,8 +374,10 @@ button {
   transition-timing-function: var(--ease-out-product);
 }
 
-:where(button:not([data-square])) {
-  min-height: 44px;
+@layer base {
+  :where(button:not([data-square])) {
+    min-height: 44px;
+  }
 }
 
 .screen-enter {
