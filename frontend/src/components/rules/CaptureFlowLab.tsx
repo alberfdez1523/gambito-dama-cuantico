@@ -66,13 +66,13 @@ export default function CaptureFlowLab({ scenarios, es }: CaptureFlowLabProps) {
           <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:gap-8">
             <div className="min-w-0 flex-1 space-y-3">
               <div>
-                <span className="text-ui-xs font-semibold uppercase tracking-wider text-indigo-400">
+                <span className="text-ui-xs font-semibold uppercase tracking-wider text-quantum-light">
                   {es ? 'Qué se mide' : 'What is measured'}
                 </span>
                 <p className="mt-1 text-ui-sm text-white">{active.measured}</p>
               </div>
               <div>
-                <span className="text-ui-xs font-semibold uppercase tracking-wider text-indigo-400">
+                <span className="text-ui-xs font-semibold uppercase tracking-wider text-quantum-light">
                   {es ? 'Resultado' : 'Outcome'}
                 </span>
                 <p className="mt-1 text-ui-sm text-neutral-300">{active.outcome}</p>
